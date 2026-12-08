@@ -11,7 +11,7 @@ Napisz funkcję `dwie_wieze(board)`.
 Obowiązują następujące zasady:
 
 - Wieże należy ustawić na dwóch różnych polach.
-- Każda wieża ma w zasięgu cały swój wiersz i całą swoją kolumnę. Wieże nie blokują sobie zasięgu.
+- Każda wieża ma w zasięgu cały swój wiersz i całą swoją kolumnę.
 - Pole znajdujące się w zasięgu obu wież liczy się do sumy tylko raz.
 - Punkty z pól zajętych przez wieże nie liczą się do sumy, nawet jeśli te pola są w zasięgu drugiej wieży.
 
