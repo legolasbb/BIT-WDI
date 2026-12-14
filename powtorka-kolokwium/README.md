@@ -1,5 +1,7 @@
 # Powtórka przed kolokwium z WDI
 
+[Powtórka teorii](powtorka.md) do przejrzenia przed kolokwium.
+
 Zadania pochodzą z archiwalnych kolokwiów z WDI.
 
 1. [Zgodne liczby](zgodne-liczby/tresc.md) — zadanie 1A z 16 listopada 2023 r.
