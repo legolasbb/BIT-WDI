@@ -1,6 +1,6 @@
 # Powtórka przed kolokwium z WDI
 
-Zadania pochodzą z archiwalnych kolokwiów z WDI. W treściach podano datę i oznaczenie każdego zadania oraz doprecyzowano interfejs na potrzeby testów. W arkuszach na każde zadanie przewidziano 25 minut.
+Zadania pochodzą z archiwalnych kolokwiów z WDI.
 
 1. [Zgodne liczby](zgodne-liczby/tresc.md) — zadanie 1A z 16 listopada 2023 r.
 2. [Mosty między wyspami](mosty-miedzy-wyspami/tresc.md) — zadanie 3A z 13 stycznia 2025 r.
